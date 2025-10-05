@@ -140,4 +140,4 @@ gemini-clone/
 
 1. **Clone the repository**
 git clone https://github.com/YOUR_USERNAME/gemini-clone.git
-cd gemini-clone
+cd gemini-clone# Kuvaka
