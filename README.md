@@ -4,7 +4,7 @@ A fully functional, responsive, and visually appealing Gemini-style conversation
 
 ## 🚀 Live Demo
 
-**Live URL**: [https://your-project-url.vercel.app](https://your-project-url.vercel.app)
+**Live URL**: [https://kuvaka-ten.vercel.app/](https://kuvaka-ten.vercel.app/)
 
 **Demo Credentials**:
 - Use any valid phone number (10+ digits)
@@ -12,17 +12,6 @@ A fully functional, responsive, and visually appealing Gemini-style conversation
 
 ---
 
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Installation & Setup](#installation--setup)
-- [Key Implementations](#key-implementations)
-- [Screenshots](#screenshots)
-- [Author](#author)
-
----
 
 ## ✨ Features
 
@@ -142,3 +131,8 @@ gemini-clone/
 git clone https://github.com/YOUR_USERNAME/gemini-clone.git
 cd gemini-clone# Kuvaka
 # Kuvaka
+2. **Install dependencies**
+npm install
+3. **Run development server**
+npm run dev
+
